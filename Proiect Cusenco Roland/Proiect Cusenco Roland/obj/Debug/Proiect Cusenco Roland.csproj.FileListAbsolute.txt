@@ -1,0 +1,20 @@
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\bin\Debug\Proiect Cusenco Roland.exe.config
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\bin\Debug\Proiect Cusenco Roland.exe
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\bin\Debug\Proiect Cusenco Roland.pdb
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect Cusenco Roland.csproj.AssemblyReference.cache
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect_Cusenco_Roland.Properties.Resources.resources
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect Cusenco Roland.csproj.GenerateResource.cache
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect Cusenco Roland.csproj.CoreCompileInputs.cache
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect Cusenco Roland.exe
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect Cusenco Roland.pdb
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\bin\Debug\FitnessDB.mdf
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\bin\Debug\FitnessDB_log.ldf
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect_Cusenco_Roland.FormLogin.resources
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect_Cusenco_Roland.FormDashboardAngajat.resources
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect_Cusenco_Roland.FormDashboardAdmin.resources
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect_Cusenco_Roland.FormDashboardClient.resources
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect_Cusenco_Roland.FormUtilizatori.resources
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect_Cusenco_Roland.FormServicii.resources
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect_Cusenco_Roland.FormPlati.resources
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect_Cusenco_Roland.FormProgramari.resources
+C:\Users\eu\source\repos\Proiect Cusenco Roland\Proiect Cusenco Roland\obj\Debug\Proiect_Cusenco_Roland.FormProgramariClient.resources
